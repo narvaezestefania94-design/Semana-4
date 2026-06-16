@@ -1,0 +1,10 @@
+Las comunidades que construyen sus propias herramientas tecnológicas con tecnologías 
+abiertas como Node.js ganan autonomía y capacidad de decisión sobre sus procesos. 
+Al no depender de plataformas cerradas, pueden adaptar las soluciones a sus necesidades 
+reales y no a las de una empresa externa. Además, el software abierto fomenta la 
+transparencia, permitiendo que cualquier integrante revise, mejore o audite el código. 
+Esto fortalece la confianza colectiva y promueve la participación activa. También 
+impulsa el aprendizaje técnico dentro de la comunidad, creando habilidades locales y 
+reduciendo brechas digitales. Finalmente, desarrollar tecnología propia permite que las 
+ciudadanas creen soluciones sostenibles, escalables y alineadas con su identidad y 
+contexto social.
